@@ -4,11 +4,14 @@ This repository contains five Python notebooks developed during a research inter
 
 The project combines optical and near-infrared spectroscopy, integral field spectroscopy, and high-resolution imaging to evaluate the gravitational lensing hypothesis and characterize the physical properties of both sources.
 
-## 📄 Related Publication
+
+## 📄 Project Status
+
+This research project was completed during a science internship at the International Gemini Observatory (NOIRLab/AURA) in 2025. The results were published in *The Astrophysical Journal*.
 
 **Mata Sánchez et al. (2026)**  
-*To Be Lensed or Not to Be Lensed: On the Nature of the Alleged High-z Lensed Quasars J0109–5424 and P170+20*  
-The Astrophysical Journal
+*To Be Lensed or Not to Be Lensed: On the Nature of the Alleged High-z Lensed Quasars J0109–5424 and P170+20*
+
 
 [Read the paper](https://doi.org/10.3847/1538-4357/ae9d7e)
 
@@ -108,13 +111,6 @@ The final scientific results and figures are available in the associated publica
 
 ---
 
-## 📌 Project Status
-
-Completed research project developed during a science internship at the International Gemini Observatory (NOIRLab/AURA).
-
-The results have been published in The Astrophysical Journal. 
-
----
 
 ## 👩‍💻 Author
 
