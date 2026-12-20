@@ -112,7 +112,7 @@ The final scientific results and figures are available in the associated publica
 
 Completed research project developed during a science internship at the International Gemini Observatory (NOIRLab/AURA).
 
-The results have been published in The Astrophysical Journal. Link: https://iopscience.iop.org/article/10.3847/1538-4357/ae9d7e.
+The results have been published in The Astrophysical Journal. 
 
 ---
 
