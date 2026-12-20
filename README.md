@@ -119,5 +119,4 @@ The results have been published in The Astrophysical Journal.
 ## 👩‍💻 Author
 
 **Aurora Mata Sánchez** 
-
-Science Intern — International Gemini Observatory (2025)
+ International Gemini Observatory
